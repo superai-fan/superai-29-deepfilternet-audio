@@ -1,0 +1,30 @@
+{
+  "id": "superai-29",
+  "slug": "deepfilternet-audio",
+  "name_en": "SuperAI CleanAudio Studio",
+  "name_zh": "SuperAI 播客降噪台",
+  "version": "1.0.0",
+  "category": "voice-audio",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "audio",
+    "denoise",
+    "podcast",
+    "voice",
+    "broadcast",
+    "降噪",
+    "音频修复",
+    "播客"
+  ],
+  "summary_en": "Offline deep-filtering speech enhancement and background noise removal workstation for podcasts, calls, and lectures.",
+  "summary_zh": "离线深度语音降噪与广播级人声精修工作台，专为播客、录音与网课清晰化打造。",
+  "homepage": "https://superai.fan/plugins/deepfilternet-audio",
+  "repository": "https://github.com/superai-fan/superai-29-deepfilternet-audio",
+  "zero_trust_verified": true
+}
